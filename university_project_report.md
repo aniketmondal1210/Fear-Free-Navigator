@@ -1,7 +1,7 @@
 # University Project Report: Fear-Free Night Navigator
 
 **Project Title:** Fear-Free Night Navigator: A Multi-City Safety-Prioritized Routing Infrastructure  
-**Author:** Sai Vaishno Mohanty  
+**Author:** Aniket Mondal 
 **Institution:** Lovely Professional University  
 **Department:** School of Computer Science and Engineering 
 **Date:** May 6, 2026  
